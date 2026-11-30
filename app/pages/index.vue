@@ -53,5 +53,8 @@ onMounted(() => {
   registerUploadInput(uploadInputRef.value);
   addUploadListener();
   mountAutosave();
+  if (mainTextDivRef.value) {
+    mainTextDivRef.value.innerText = mainTextDivRef.value.innerText.replaceAll('\n\n\n', '\n\n');
+  }
 })
 </script>
